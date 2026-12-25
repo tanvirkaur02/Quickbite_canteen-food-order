@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickBite - Canteen Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍔 QuickBite</h1>
+    <p>Your Campus Canteen, Just One Click Away!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#cart">My Cart</a>
+</nav>
+
+<section id="home" class="welcome">
+    <h2>Welcome to QuickBite!</h2>
+    <p>Order your favourite food without standing in a queue.</p>
+</section>
+
+<section id="menu">
+    <h2>🍕 Our Food Menu</h2>
+
+    <input type="text" id="search"
+    placeholder="Search your favourite food..."
+    onkeyup="searchFood()">
+
+    <div class="menu" id="foodMenu">
+
+        <div class="food">
+            <h3>🍕 Pizza</h3>
+            <p>₹120</p>
+            <button onclick="addToCart('Pizza',120)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🍔 Burger</h3>
+            <p>₹80</p>
+            <button onclick="addToCart('Burger',80)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🥪 Sandwich</h3>
+            <p>₹60</p>
+            <button onclick="addToCart('Sandwich',60)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🍟 French Fries</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('French Fries',50)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🍜 Noodles</h3>
+            <p>₹70</p>
+            <button onclick="addToCart('Noodles',70)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🥟 Momos</h3>
+            <p>₹60</p>
+            <button onclick="addToCart('Momos',60)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🥤 Cold Coffee</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('Cold Coffee',50)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>🍰 Cake</h3>
+            <p>₹40</p>
+            <button onclick="addToCart('Cake',40)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="cart" class="cart">
+    <h2>🛒 My Cart</h2>
+
+    <input type="text" id="customer"
+    placeholder="Enter your name">
+
+    <h3>Order Type</h3>
+
+    <select id="orderType">
+        <option value="Takeaway">Takeaway</option>
+        <option value="Dine-in">Dine-in</option>
+    </select>
+
+    <ul id="cartItems"></ul>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <p>Estimated Preparation Time: <span id="time">0 minutes</span></p>
+
+    <button onclick="placeOrder()">Confirm Order</button>
+</section>
+
+<footer>
+    <p>QuickBite © 2026 | College Canteen Ordering System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
